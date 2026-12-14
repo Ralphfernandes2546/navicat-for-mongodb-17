@@ -66,3 +66,4 @@ Yes. Right-click the result grid, choose Export Wizard, and pick Excel or CSV as
 Navicat is a registered trademark of PremiumSoft CyberTech Ltd. MongoDB is a trademark of MongoDB Inc. This page is an independent quick-start guide and is not affiliated with either vendor.
 
 <!-- m:eb2f37d6a1 -->
+
